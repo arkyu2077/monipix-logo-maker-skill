@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-logo-maker": {
+    "api": {
       "serverUrl": "https://logo-maker.plugins.monipix.com/mcp"
     }
   }

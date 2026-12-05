@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://logo-maker.plugins.monipix.com/mcp`)
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-logo-maker-skill
+gemini extensions install https://github.com/monipix/ai-logo-maker-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-logo-maker-skill
+agy plugin install https://github.com/monipix/ai-logo-maker-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)
