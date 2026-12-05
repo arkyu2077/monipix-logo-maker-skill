@@ -1,0 +1,18 @@
+{
+  "name": "monipix-logo-maker",
+  "displayName": "Monipix AI Logo Maker",
+  "version": "1.0.0",
+  "description": "Design brand logos, icons, wordmarks, emblems, mascots, and geometric marks with Monipix AI Logo Maker.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/ai-logo-generator",
+  "repository": "https://github.com/arkyu2077/monipix-logo-maker-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Design 2 minimalist geometric logo concepts for 'Northstar Coffee' in navy and warm copper on white (quote first)",
+    "Create a 1K wordmark logo for 'Lumina Audio' in warm gold on a dark slate background using Seedream 5.5",
+    "Show all 6 Monipix logo models and quote a transparent-ready emblem logo for 'Harbor Roasters'"
+  ]
+}
