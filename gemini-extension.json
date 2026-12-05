@@ -1,6 +1,6 @@
 {
   "name": "monipix-logo-maker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Design brand logos, icons, wordmarks, emblems, mascots, and geometric marks with Monipix AI Logo Maker.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
